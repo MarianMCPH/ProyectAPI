@@ -1,0 +1,4 @@
+__pycahe__
+*.sqlite3
+.venv
+.env
